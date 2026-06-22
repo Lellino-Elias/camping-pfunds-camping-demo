@@ -58,7 +58,7 @@ const campingPfunds: CampsiteConfig = {
       { title: "Abgetrennter Wohnmobilpark", text: "Ein eigener Bereich vor dem Gelände für Wohnmobile bis 20 Meter Länge — bequem an- und abreisen.", image: { src: `${IMG}/wohnmobilpark.webp`, alt: "Abgetrennter Wohnmobilpark vor dem Camping Via Claudiasee" } },
       { title: "Zeltplatz für Radler", text: "Eine eigene Zone nur für Zelte mit Fahrrad oder Motorrad, direkt am Fernradweg Via Claudia Augusta.", image: { src: `${IMG}/zeltplatz.webp`, alt: "Zeltplatz mit Fahrrädern am Camping Via Claudiasee" } },
       { title: "Minimarkt & Campingstüberl", text: "Grundnahrungsmittel, Snacks, Kaffee und täglich frische Brötchen vom Bäcker — alles direkt am Platz.", image: { src: `${IMG}/minimarkt-stueberl.webp`, alt: "Campingstüberl und Minimarkt am Camping Via Claudiasee" } },
-      { title: "Spielplatz & Streichelzoo", text: "Großer Kinderspielplatz mit Schaukeln und Rutsche, dazu Tiere im Streichelzoo im Frühjahr und Herbst.", image: { src: `${IMG}/spielplatz.webp`, alt: "Kinderspielplatz mit Schaukeln am Camping Via Claudiasee" } },
+      { title: "Spielplatz & Streichelzoo", text: "Großer Kinderspielplatz mit Schaukeln und Rutsche, dazu Tiere im Streichelzoo im Frühjahr und Herbst.", image: { src: `${IMG}/spielplatz.webp`, alt: "Kinder entdecken den Erlebnisweg beim Camping Via Claudiasee" } },
       { title: "Baden im Via Claudiasee", text: "Großzügige Liegeflächen, ein Holzsteg und klares Wasser — der Badesee gehört ganz den Campinggästen.", image: { src: `${IMG}/baden-sup.webp`, alt: "Badegäste mit SUP-Board auf dem Via Claudiasee" } },
     ],
   },
@@ -88,10 +88,10 @@ const campingPfunds: CampsiteConfig = {
     tag: "Ganzjährig geöffnet",
     moreCount: 30,
     images: [
-      { src: `${IMG}/galerie-seeblick.webp`, alt: "Blick über den Via Claudiasee und den Campingplatz im Tal" },
+      { src: `${IMG}/galerie-seeblick.webp`, alt: "Blick über Via Claudiasee und Zeltwiese mit Bergpanorama im Tiroler Oberland" },
       { src: `${IMG}/galerie-see-wasserfall.webp`, alt: "Via Claudiasee mit Wasserfall und Ruhebank am Ufer" },
       { src: `${IMG}/galerie-stellplaetze.webp`, alt: "Stellplätze mit Wohnwagen unter Bäumen am Camping Via Claudiasee" },
-      { src: `${IMG}/galerie-dauercamper.webp`, alt: "Gemütlicher Dauercamper-Platz mit Blumengarten am Via Claudiasee" },
+      { src: `${IMG}/galerie-dauercamper.webp`, alt: "Dauercamper-Stellplätze unter Bäumen am Camping Via Claudiasee" },
     ],
   },
 
