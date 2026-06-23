@@ -88,7 +88,7 @@ const campingPfunds: CampsiteConfig = {
     tag: "Ganzjährig geöffnet",
     moreCount: 30,
     images: [
-      { src: `${IMG}/galerie-seeblick.webp`, alt: "Blick über Via Claudiasee und Zeltwiese mit Bergpanorama im Tiroler Oberland" },
+      { src: `${IMG}/galerie-seeblick.webp`, alt: "Blick vom Hang auf den Via Claudiasee mit Steg und Campinggelände im Tiroler Bergtal" },
       { src: `${IMG}/galerie-see-wasserfall.webp`, alt: "Via Claudiasee mit Wasserfall und Ruhebank am Ufer" },
       { src: `${IMG}/galerie-stellplaetze.webp`, alt: "Stellplätze mit Wohnwagen unter Bäumen am Camping Via Claudiasee" },
       { src: `${IMG}/galerie-dauercamper.webp`, alt: "Dauercamper-Stellplätze unter Bäumen am Camping Via Claudiasee" },
